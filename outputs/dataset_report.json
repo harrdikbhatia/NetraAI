@@ -1,0 +1,48 @@
+{
+  "csv_path": "D:\\CVIP PROJECT\\CVIP DATASET\\train.csv",
+  "image_directory": "D:\\CVIP PROJECT\\CVIP DATASET\\train_images",
+  "training_rows": 3662,
+  "training_images": 3662,
+  "matched_images": 3662,
+  "duplicate_id_records": 0,
+  "missing_images": 0,
+  "unmatched_images": 0,
+  "invalid_labels": 0,
+  "blank_rows": 0,
+  "unreadable_images": 0,
+  "grade_mapping": {
+    "0": "No DR",
+    "1": "Mild",
+    "2": "Moderate",
+    "3": "Severe",
+    "4": "Proliferative DR"
+  },
+  "grade_counts": {
+    "0": 1805,
+    "1": 370,
+    "2": 999,
+    "3": 193,
+    "4": 295
+  },
+  "image_dimensions": {
+    "1050x1050": 974,
+    "1467x1110": 2,
+    "1476x1117": 14,
+    "1504x1000": 92,
+    "1844x1226": 61,
+    "2048x1536": 351,
+    "2144x1424": 28,
+    "2146x1764": 1,
+    "2416x1736": 638,
+    "2588x1958": 533,
+    "2896x1944": 34,
+    "3216x2136": 410,
+    "3388x2588": 141,
+    "4288x2848": 52,
+    "474x358": 2,
+    "640x480": 42,
+    "819x614": 287
+  },
+  "total_image_bytes": 8603064803,
+  "mean_image_bytes": 2349280.394046969
+}

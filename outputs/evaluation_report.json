@@ -1,0 +1,115 @@
+{
+  "model": "EfficientNetB0 (ImageNet weights, frozen backbone)",
+  "class_index_mapping": {
+    "0": "No DR",
+    "1": "Mild DR",
+    "2": "Moderate DR",
+    "3": "Severe DR",
+    "4": "Proliferative DR"
+  },
+  "image_size": [
+    224,
+    224
+  ],
+  "train_samples": 2929,
+  "validation_samples": 733,
+  "train_accuracy": 0.7767155766487122,
+  "train_loss": 0.5934918522834778,
+  "validation_accuracy": 0.7175989151000977,
+  "validation_loss": 0.6982967853546143,
+  "quadratic_weighted_kappa": 0.8086270414403155,
+  "class_weights": {
+    "0": 0.4056786703601108,
+    "1": 1.979054054054054,
+    "2": 0.7331664580725907,
+    "3": 3.803896103896104,
+    "4": 2.4822033898305085
+  },
+  "classification_report": {
+    "No DR": {
+      "precision": 0.9505494505494505,
+      "recall": 0.9584487534626038,
+      "f1-score": 0.9544827586206897,
+      "support": 361.0
+    },
+    "Mild DR": {
+      "precision": 0.375,
+      "recall": 0.6081081081081081,
+      "f1-score": 0.4639175257731959,
+      "support": 74.0
+    },
+    "Moderate DR": {
+      "precision": 0.743801652892562,
+      "recall": 0.45,
+      "f1-score": 0.5607476635514018,
+      "support": 200.0
+    },
+    "Severe DR": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5384615384615384,
+      "f1-score": 0.4117647058823529,
+      "support": 39.0
+    },
+    "Proliferative DR": {
+      "precision": 0.36923076923076925,
+      "recall": 0.4067796610169492,
+      "f1-score": 0.3870967741935484,
+      "support": 59.0
+    },
+    "accuracy": 0.7175989085948158,
+    "macro avg": {
+      "precision": 0.5543830412012231,
+      "recall": 0.5923596122098399,
+      "f1-score": 0.5556018856042377,
+      "support": 733.0
+    },
+    "weighted avg": {
+      "precision": 0.7564028616800537,
+      "recall": 0.7175989085948158,
+      "f1-score": 0.7229812260387407,
+      "support": 733.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      346,
+      13,
+      2,
+      0,
+      0
+    ],
+    [
+      11,
+      45,
+      13,
+      1,
+      4
+    ],
+    [
+      7,
+      47,
+      90,
+      30,
+      26
+    ],
+    [
+      0,
+      3,
+      4,
+      21,
+      11
+    ],
+    [
+      0,
+      12,
+      12,
+      11,
+      24
+    ]
+  ],
+  "best_model_path": "D:\\CVIP PROJECT\\Hack\\models\\best_model.keras",
+  "best_epoch": 9,
+  "epochs_completed": 14,
+  "tensorflow_version": "2.15.1",
+  "gpu_devices": []
+}
